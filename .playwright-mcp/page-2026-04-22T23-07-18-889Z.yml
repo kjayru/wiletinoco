@@ -1,0 +1,338 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]:
+      - img "WT" [ref=e7]
+      - generic [ref=e8]: Disponible para proyectos
+    - generic [ref=e11]:
+      - img "Wile Tinoco" [ref=e12]
+      - generic: Wile
+    - generic [ref=e13]:
+      - paragraph [ref=e14]: wiltinoco@gmail.com
+      - paragraph [ref=e15]:
+        - generic [ref=e16]: 
+        - text: La Victoria, Lima — Perú
+    - generic [ref=e17]:
+      - link "GitHub" [ref=e18] [cursor=pointer]:
+        - /url: https://github.com/kjayru
+        - img [ref=e19]
+      - link "LinkedIn" [ref=e21] [cursor=pointer]:
+        - /url: https://www.linkedin.com/in/wile-tinoco-95290bb3
+        - img [ref=e22]
+      - link "WhatsApp" [ref=e24] [cursor=pointer]:
+        - /url: https://wa.me/51946566558
+        - img [ref=e25]
+      - link "Email" [ref=e27] [cursor=pointer]:
+        - /url: mailto:wiltinoco@gmail.com
+        - img [ref=e28]
+    - link "Contáctame" [ref=e30] [cursor=pointer]:
+      - /url: "#contact"
+      - generic [ref=e31]: Contáctame
+      - img [ref=e33]
+  - main [ref=e35]:
+    - generic [ref=e37]:
+      - generic [ref=e38]: • Introducción
+      - heading "Senior Full Stack Developer & Arquitecto de Soluciones Web" [level=1] [ref=e39]:
+        - text: Senior Full Stack Developer
+        - text: "& Arquitecto de Soluciones Web"
+      - paragraph [ref=e40]:
+        - text: Especialista en .NET Core, Node.js y arquitecturas modernas,
+        - text: con más de 26 años construyendo sistemas escalables e integraciones contables.
+        - text: Experiencia en Inteligencia Artificial y desarrollo de AI Agents.
+      - generic [ref=e41]:
+        - generic [ref=e42]: .NET Core
+        - generic [ref=e43]: Node.js
+        - generic [ref=e44]: Angular / React / Next.js
+        - generic [ref=e45]: Azure & DevOps
+        - generic [ref=e46]: AI Agents
+      - generic [ref=e47]:
+        - generic [ref=e48]:
+          - generic [ref=e49]: • Años de experiencia
+          - generic [ref=e50]: 26+
+        - generic [ref=e51]:
+          - generic [ref=e52]: • Proyectos completados
+          - generic [ref=e53]: 100+
+    - generic [ref=e55]:
+      - generic [ref=e56]: • Experiencia
+      - paragraph [ref=e57]:
+        - text: Más de 26 años construyendo soluciones digitales robustas,
+        - text: desde integraciones contables hasta arquitecturas cloud y AI Agents.
+      - generic [ref=e58]:
+        - generic [ref=e59]:
+          - generic [ref=e60]: Khipu
+          - generic [ref=e61]:
+            - heading "Senior Full Stack Developer" [level=3] [ref=e62]
+            - generic [ref=e63]: Ago 2025 – May 2026
+          - paragraph [ref=e64]: Integraciones contables automatizadas con Node.js, Prisma, PostgreSQL y Next.js. Aplicación integradora .NET Core (WinForms), webhooks en tiempo real — reducción del 70% en tiempo operativo y +1,000 transacciones diarias.
+        - separator [ref=e65]
+        - generic [ref=e66]:
+          - generic [ref=e67]: Havas Worldwide SAC
+          - generic [ref=e68]:
+            - heading "Full Stack Developer" [level=3] [ref=e69]
+            - generic [ref=e70]: Ago 2013 – Dic 2024
+          - paragraph [ref=e71]: Desarrollo con .NET Core, Laravel, React, Angular y Next.js. Administración de infraestructura en Azure y DigitalOcean, CI/CD con Azure DevOps y Jenkins, optimización de bases de datos.
+        - separator [ref=e72]
+        - generic [ref=e73]:
+          - generic [ref=e74]: Nativo Digital
+          - generic [ref=e75]:
+            - heading "Senior Developer" [level=3] [ref=e76]
+            - generic [ref=e77]: 2011 – 2013
+          - paragraph [ref=e78]: Modelado de negocios, desarrollo con .NET, Angular y Node.js.
+        - separator [ref=e79]
+        - generic [ref=e80]:
+          - generic [ref=e81]: Liquid SAC
+          - generic [ref=e82]:
+            - heading "Senior Developer" [level=3] [ref=e83]
+            - generic [ref=e84]: 2012 – 2013
+          - paragraph [ref=e85]: Administración de servidores Azure y DigitalOcean, Linux y Windows Server.
+        - separator [ref=e86]
+        - generic [ref=e87]:
+          - generic [ref=e88]: Petroperú
+          - generic [ref=e89]:
+            - heading "Analista Programador" [level=3] [ref=e90]
+            - generic [ref=e91]: 2011 – 2012
+          - paragraph [ref=e92]: Desarrollo y mantenimiento de aplicaciones con Oracle, SQL Server y PostgreSQL.
+        - separator [ref=e93]
+        - generic [ref=e94]:
+          - generic [ref=e95]: Redcol SAC
+          - generic [ref=e96]:
+            - heading "Analista Programador" [level=3] [ref=e97]
+            - generic [ref=e98]: 2008 – 2011
+          - paragraph [ref=e99]: Desarrollo de aplicaciones y administración de servidores.
+    - generic [ref=e101]:
+      - generic [ref=e103]:
+        - generic [ref=e104]: Proyectos Seleccionados
+        - generic [ref=e105]: •
+        - generic [ref=e106]: Selected Work
+        - generic [ref=e107]: •
+        - generic [ref=e108]: Proyectos Seleccionados
+        - generic [ref=e109]: •
+        - generic [ref=e110]: Selected Work
+        - generic [ref=e111]: •
+        - generic [ref=e112]: Proyectos Seleccionados
+        - generic [ref=e113]: •
+        - generic [ref=e114]: Selected Work
+        - generic [ref=e115]: •
+        - generic [ref=e116]: Proyectos Seleccionados
+        - generic [ref=e117]: •
+        - generic [ref=e118]: Selected Work
+        - generic [ref=e119]: •
+      - generic [ref=e120]:
+        - generic [ref=e121]:
+          - generic [ref=e124]: 
+          - generic [ref=e125]:
+            - generic [ref=e126]: Integración Contable — Khipu
+            - generic [ref=e127]:
+              - heading "Motor de Integración Contable" [level=3] [ref=e128]
+              - link "Ver proyecto" [ref=e129] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e130]
+            - generic [ref=e132]: 2025 – 2026
+        - generic [ref=e133]:
+          - generic [ref=e136]: 
+          - generic [ref=e137]:
+            - generic [ref=e138]: Full Stack — Havas Worldwide
+            - generic [ref=e139]:
+              - heading "Plataforma Digital Corporativa" [level=3] [ref=e140]
+              - link "Ver proyecto" [ref=e141] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e142]
+            - generic [ref=e144]: 2013 – 2024
+        - generic [ref=e145]:
+          - generic [ref=e148]: 
+          - generic [ref=e149]:
+            - generic [ref=e150]: DevOps & Cloud
+            - generic [ref=e151]:
+              - heading "Pipeline CI/CD Azure + Jenkins" [level=3] [ref=e152]
+              - link "Ver proyecto" [ref=e153] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e154]
+            - generic [ref=e156]: "2020"
+        - generic [ref=e157]:
+          - generic [ref=e160]: 
+          - generic [ref=e161]:
+            - generic [ref=e162]: Inteligencia Artificial
+            - generic [ref=e163]:
+              - heading "AI Agents & Automatización" [level=3] [ref=e164]
+              - link "Ver proyecto" [ref=e165] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e166]
+            - generic [ref=e168]: 2024 – 2025
+    - generic [ref=e170]:
+      - generic [ref=e171]: • Servicios
+      - generic [ref=e172]:
+        - generic [ref=e173] [cursor=pointer]:
+          - generic [ref=e174]:
+            - generic [ref=e175]: "01"
+            - heading "Desarrollo Full Stack" [level=2] [ref=e176]
+            - generic [ref=e178]: 
+          - list [ref=e179]:
+            - listitem [ref=e180]:
+              - generic [ref=e181]: 
+              - text: .NET Core & Node.js
+            - listitem [ref=e182]:
+              - generic [ref=e183]: 
+              - text: Angular, React, Vue, Next.js
+            - listitem [ref=e184]:
+              - generic [ref=e185]: 
+              - text: APIs REST & Webhooks en tiempo real
+            - listitem [ref=e186]:
+              - generic [ref=e187]: 
+              - text: Arquitecturas DDD & microservicios
+        - separator [ref=e188]
+        - generic [ref=e190] [cursor=pointer]:
+          - generic [ref=e191]: "02"
+          - heading "Integraciones Contables & ERP" [level=2] [ref=e192]
+          - generic [ref=e194]: 
+        - separator [ref=e195]
+        - generic [ref=e197] [cursor=pointer]:
+          - generic [ref=e198]: "03"
+          - heading "DevOps & Cloud" [level=2] [ref=e199]
+          - generic [ref=e201]: 
+        - separator [ref=e202]
+        - generic [ref=e204] [cursor=pointer]:
+          - generic [ref=e205]: "04"
+          - heading "Inteligencia Artificial & AI Agents" [level=2] [ref=e206]
+          - generic [ref=e208]: 
+        - separator [ref=e209]
+      - generic [ref=e210]:
+        - generic [ref=e211]:
+          - generic [ref=e212]: 
+          - text: Disponible
+          - strong [ref=e213]: en todo el mundo
+        - link "Contáctame" [ref=e214] [cursor=pointer]:
+          - /url: "#contact"
+          - text: Contáctame
+          - img [ref=e216]
+    - generic [ref=e219]:
+      - generic [ref=e220]: • Sobre mí
+      - heading "Detrás de cada solución hay una historia técnica" [level=2] [ref=e221]:
+        - text: Detrás de cada solución
+        - text: hay una
+        - emphasis [ref=e222]: historia técnica
+      - paragraph [ref=e223]: Desarrollador Full Stack Senior con más de 26 años de experiencia en desarrollo web, aplicaciones de escritorio y administración de servidores. Especializado en .NET Core, Node.js y arquitecturas modernas, con sólida experiencia en integraciones contables, automatización de procesos y soluciones escalables. Actualmente explorando Inteligencia Artificial y desarrollo de AI Agents.
+      - generic [ref=e224]:
+        - generic [ref=e225]:
+          - heading "Backend & Full Stack" [level=4] [ref=e226]
+          - generic [ref=e227]:
+            - generic [ref=e228]: .NET Core
+            - generic [ref=e229]: Node.js
+            - generic [ref=e230]: Laravel
+            - generic [ref=e231]: Next.js
+            - generic [ref=e232]: DDD
+        - generic [ref=e233]:
+          - heading "Frontend" [level=4] [ref=e234]
+          - generic [ref=e235]:
+            - generic [ref=e236]: Angular
+            - generic [ref=e237]: React
+            - generic [ref=e238]: Vue
+            - generic [ref=e239]: Next.js
+        - generic [ref=e240]:
+          - heading "Infraestructura & Cloud" [level=4] [ref=e241]
+          - generic [ref=e242]:
+            - generic [ref=e243]: Azure
+            - generic [ref=e244]: DigitalOcean
+            - generic [ref=e245]: Docker
+            - generic [ref=e246]: CI/CD
+            - generic [ref=e247]: Linux Server
+        - generic [ref=e248]:
+          - heading "Bases de datos" [level=4] [ref=e249]
+          - generic [ref=e250]:
+            - generic [ref=e251]: PostgreSQL
+            - generic [ref=e252]: SQL Server
+            - generic [ref=e253]: Oracle
+            - generic [ref=e254]: Prisma
+        - generic [ref=e255]:
+          - heading "Inteligencia Artificial" [level=4] [ref=e256]
+          - generic [ref=e257]:
+            - generic [ref=e258]: AI Agents
+            - generic [ref=e259]: Integraciones IA
+            - generic [ref=e260]: Automatización
+    - generic [ref=e262]:
+      - generic [ref=e263]: • Contacto
+      - heading "Hablemos de tu próximo proyecto" [level=2] [ref=e264]:
+        - text: Hablemos de tu
+        - text: próximo proyecto
+      - generic [ref=e266]:
+        - generic [ref=e267]:
+          - generic [ref=e268]:
+            - generic [ref=e269]: Nombre
+            - textbox "Tu nombre completo" [ref=e270]
+          - generic [ref=e271]:
+            - generic [ref=e272]: Email
+            - textbox "tu@correo.com" [ref=e273]
+        - generic [ref=e274]:
+          - generic [ref=e275]: WhatsApp / Teléfono
+          - textbox "+51 946 566 558" [ref=e276]
+        - generic [ref=e277]:
+          - generic [ref=e278]: Mensaje
+          - textbox "Cuéntame sobre tu proyecto..." [ref=e279]
+        - generic [ref=e280]:
+          - generic [ref=e281]: Presupuesto estimado
+          - generic [ref=e282]:
+            - button "< S/.500" [ref=e283] [cursor=pointer]
+            - button "S/.500 – S/.2,000" [ref=e284] [cursor=pointer]
+            - button "S/.2,000 – S/.10,000" [ref=e285] [cursor=pointer]
+            - button "> S/.10,000" [ref=e286] [cursor=pointer]
+        - button "Enviar mensaje" [ref=e287] [cursor=pointer]:
+          - text: Enviar mensaje
+          - img [ref=e289]
+    - generic [ref=e292]:
+      - generic [ref=e293]:
+        - generic: Wile
+        - generic [ref=e295]:
+          - generic [ref=e296]: Hablemos
+          - generic [ref=e297]: •
+          - generic [ref=e298]: Contáctame
+          - generic [ref=e299]: •
+          - generic [ref=e300]: Hablemos
+          - generic [ref=e301]: •
+          - generic [ref=e302]: Contáctame
+          - generic [ref=e303]: •
+          - generic [ref=e304]: Hablemos
+          - generic [ref=e305]: •
+          - generic [ref=e306]: Contáctame
+          - generic [ref=e307]: •
+          - generic [ref=e308]: Hablemos
+          - generic [ref=e309]: •
+          - generic [ref=e310]: Contáctame
+          - generic [ref=e311]: •
+          - generic [ref=e312]: Hablemos
+          - generic [ref=e313]: •
+          - generic [ref=e314]: Contáctame
+          - generic [ref=e315]: •
+          - generic [ref=e316]: Hablemos
+          - generic [ref=e317]: •
+          - generic [ref=e318]: Contáctame
+          - generic [ref=e319]: •
+      - generic [ref=e320]:
+        - paragraph [ref=e321]: © 2026 Wile Tinoco. Todos los derechos reservados.
+        - generic [ref=e322]:
+          - link "GitHub" [ref=e323] [cursor=pointer]:
+            - /url: https://github.com/kjayru
+          - link "Email" [ref=e324] [cursor=pointer]:
+            - /url: mailto:wiltinoco@gmail.com
+          - link "WhatsApp" [ref=e325] [cursor=pointer]:
+            - /url: https://wa.me/51946566558
+          - link "LinkedIn" [ref=e326] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/wile-tinoco-95290bb3
+          - link "wiletinoco.com" [ref=e327] [cursor=pointer]:
+            - /url: https://wiletinoco.com
+  - navigation [ref=e328]:
+    - link "" [ref=e329] [cursor=pointer]:
+      - /url: "#hero"
+      - generic: 
+    - link "" [ref=e330] [cursor=pointer]:
+      - /url: "#experience"
+      - generic: 
+    - link "" [ref=e331] [cursor=pointer]:
+      - /url: "#projects"
+      - generic: 
+    - link "" [ref=e332] [cursor=pointer]:
+      - /url: "#services"
+      - generic: 
+    - link "" [ref=e333] [cursor=pointer]:
+      - /url: "#about"
+      - generic: 
+    - link "" [ref=e334] [cursor=pointer]:
+      - /url: "#contact"
+      - generic: 

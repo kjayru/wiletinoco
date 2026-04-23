@@ -1,0 +1,43 @@
+<section class="section-services" id="services">
+
+  <div class="section-label">Servicios</div>
+
+  <div class="services-accordion">
+    @for (svc of services; track svc.num; let i = $index) {
+      <div class="svc-item" [class.open]="openIndex === i" (click)="toggle(i)">
+        <div class="svc-header">
+          <span class="svc-num">{{ svc.num }}</span>
+          <h2 class="svc-title">{{ svc.title }}</h2>
+          <span class="svc-toggle">
+            <i [class]="openIndex === i ? 'bi bi-dash' : 'bi bi-plus'"></i>
+          </span>
+        </div>
+        @if (openIndex === i) {
+          <ul class="svc-items">
+            @for (item of svc.items; track item) {
+              <li>
+                <i class="bi bi-dot"></i>
+                {{ item }}
+              </li>
+            }
+          </ul>
+        }
+      </div>
+      <hr class="section-divider">
+    }
+  </div>
+
+  <div class="services-footer">
+    <span class="services-reach">
+      <i class="bi bi-globe"></i>
+      Disponible <strong>en todo el mundo</strong>
+    </span>
+    <a href="#contact" class="btn-pill" (click)="$event.preventDefault()">
+      Contáctame
+      <span class="pill-arrow">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+      </span>
+    </a>
+  </div>
+
+</section>

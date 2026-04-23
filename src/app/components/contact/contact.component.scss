@@ -1,0 +1,101 @@
+@use '../../../assets/scss/_variables' as v;
+
+.section-contact {
+  padding: 6rem 4rem;
+
+  @media (max-width: 768px) { padding: 4rem 1.5rem; }
+}
+
+.contact-title {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 2.5rem;
+}
+
+.contact-card { padding: 2.5rem; }
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+
+  @media (max-width: 600px) { grid-template-columns: 1fr; }
+}
+
+.field-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+
+  label {
+    font-size: 0.78rem;
+    color: v.$color-text-muted;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+
+  input, textarea {
+    background: v.$color-surface-2;
+    border: 1px solid v.$color-border;
+    border-radius: 10px;
+    padding: 0.85rem 1rem;
+    color: v.$color-text;
+    font-family: v.$font-primary;
+    font-size: 0.95rem;
+    outline: none;
+    resize: none;
+    transition: border-color 0.2s;
+
+    &::placeholder { color: rgba(240,240,240,0.25); }
+    &:focus { border-color: v.$color-accent; }
+  }
+}
+
+.budget-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+
+  label {
+    font-size: 0.78rem;
+    color: v.$color-text-muted;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+}
+
+.budget-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.chip {
+  padding: 0.4rem 1.1rem;
+  border: 1px solid v.$color-border;
+  border-radius: 50px;
+  background: transparent;
+  color: v.$color-text-muted;
+  font-family: v.$font-primary;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s;
+
+  &:hover, &.active {
+    border-color: v.$color-accent;
+    color: v.$color-accent;
+    background: rgba(232, 93, 4, 0.08);
+  }
+}
+
+.submit-btn {
+  align-self: flex-start;
+  margin-top: 0.5rem;
+}

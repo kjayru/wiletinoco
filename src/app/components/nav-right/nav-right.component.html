@@ -1,0 +1,12 @@
+<nav class="nav-right">
+  @for (item of navItems; track item.id) {
+    <a
+      [href]="'#' + item.id"
+      class="nav-icon-btn"
+      [class.active]="activeSection === item.id"
+      [title]="item.label"
+      (click)="scrollTo(item.id, $event)">
+      <i [class]="'bi bi-' + item.icon"></i>
+    </a>
+  }
+</nav>

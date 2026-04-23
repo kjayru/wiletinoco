@@ -1,0 +1,93 @@
+@use '../../../assets/scss/_variables' as v;
+
+.section-services {
+  padding: 6rem 4rem;
+
+  @media (max-width: 768px) { padding: 4rem 1.5rem; }
+}
+
+.services-accordion {
+  margin-bottom: 3rem;
+}
+
+.svc-item {
+  cursor: pointer;
+  user-select: none;
+  padding: 2rem 0 0;
+
+  &:hover .svc-title {
+    color: v.$color-accent;
+  }
+}
+
+.svc-header {
+  display: flex;
+  align-items: baseline;
+  gap: 1.5rem;
+  padding-bottom: 2rem;
+}
+
+.svc-num {
+  font-size: 0.8rem;
+  color: v.$color-text-muted;
+  font-weight: 500;
+  flex-shrink: 0;
+  letter-spacing: 0.05em;
+}
+
+.svc-title {
+  font-size: clamp(1.8rem, 3.5vw, 3rem);
+  font-weight: 700;
+  color: v.$color-text;
+  flex: 1;
+  transition: color 0.2s;
+}
+
+.svc-toggle {
+  font-size: 1.4rem;
+  color: v.$color-text-muted;
+  flex-shrink: 0;
+  transition: color 0.2s;
+
+  .svc-item.open & { color: v.$color-accent; }
+}
+
+.svc-items {
+  list-style: none;
+  padding: 0 0 2rem 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: 0.2rem;
+    font-size: 0.92rem;
+    color: v.$color-text-muted;
+
+    i { color: v.$color-accent; font-size: 1.3rem; }
+  }
+}
+
+.services-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-top: 1rem;
+}
+
+.services-reach {
+  font-size: 0.9rem;
+  color: v.$color-text-muted;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  i { color: v.$color-text-muted; }
+
+  strong { color: v.$color-text; font-weight: 600; }
+}

@@ -1,0 +1,225 @@
+@use '../../../assets/scss/_variables' as v;
+
+.sidebar-card {
+  position: fixed;
+  top: 1.25rem;
+  left: 1.25rem;
+  bottom: 1.25rem;
+  width: 370px;
+  padding: 2rem;
+  background: v.$color-surface;
+  border: 1px solid v.$color-border;
+  border-radius: 28px;
+  z-index: 200;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+
+  @media (max-width: 1100px) {
+    display: none;
+  }
+}
+
+// Top bar — padding propio
+.sidebar-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 1.25rem 1rem;
+  flex-shrink: 0;
+}
+
+.brand-logo {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: invert(1) brightness(0.85);
+  }
+}
+
+.available-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.72rem;
+  color: v.$color-text-muted;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid v.$color-border;
+  border-radius: 20px;
+  padding: 0.28rem 0.75rem;
+  letter-spacing: 0.02em;
+
+  .available-dot {
+    width: 7px;
+    height: 7px;
+    background: #22c55e;
+    border-radius: 50%;
+    flex-shrink: 0;
+    animation: dot-pulse 2s ease-in-out infinite;
+  }
+}
+
+@keyframes dot-pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.35; }
+}
+
+// Foto — full width, overflow:hidden del card la recorta
+.profile-wrap {
+  flex-shrink: 0;
+  position: relative;
+
+  .profile-photo {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    background: v.$color-surface-2;
+
+    .photo-img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center 12%;
+      filter: grayscale(10%) brightness(0.88) contrast(1.05);
+      transition: transform 0.4s ease;
+    }
+
+    &:hover .photo-img {
+      transform: scale(1.03);
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 50%;
+      background: linear-gradient(to top, rgba(0,0,0,0.82) 0%, transparent 100%);
+      pointer-events: none;
+    }
+
+    .signature-text {
+      position: absolute;
+      bottom: 0.65rem;
+      left: 50%;
+      transform: translateX(-50%);
+      font-family: v.$font-signature;
+      font-size: 2.6rem;
+      color: rgba(255, 255, 255, 0.95);
+      text-shadow: 0 2px 16px rgba(0, 0, 0, 0.9);
+      white-space: nowrap;
+      pointer-events: none;
+      z-index: 2;
+    }
+  }
+}
+
+// Info block
+.sidebar-info {
+  padding: 1rem 0 0.6rem;
+  text-align: center;
+
+  .sidebar-email {
+    font-size: 0.8rem;
+    color: v.$color-text;
+    margin-bottom: 0.3rem;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+  }
+
+  .sidebar-location {
+    font-size: 0.76rem;
+    color: v.$color-text-muted;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3rem;
+
+    i { font-size: 0.75rem; color: v.$color-accent; }
+  }
+}
+
+// Social icons
+.sidebar-social {
+  display: flex;
+  gap: 0.45rem;
+  padding: 0;
+  margin-bottom: auto;
+  justify-content: center;
+
+  .social-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid v.$color-border;
+    background: v.$color-surface-2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: v.$color-text-muted;
+    transition: border-color 0.2s, color 0.2s, background 0.2s;
+
+    svg {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+    }
+
+    &:hover {
+      border-color: v.$color-accent;
+      color: v.$color-accent;
+      background: rgba(232, 93, 4, 0.08);
+    }
+  }
+}
+
+// CTA button
+.btn-cta {
+  margin: 1rem 1.25rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.6rem 0.6rem 0.6rem 1.2rem;
+  background: v.$color-surface-2;
+  border: 1px solid v.$color-border;
+  border-radius: 50px;
+  color: v.$color-text;
+  font-family: v.$font-primary;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.25s, background 0.25s;
+  text-decoration: none;
+
+  .cta-arrow {
+    width: 34px;
+    height: 34px;
+    background: v.$color-text;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: v.$color-bg;
+    flex-shrink: 0;
+    transition: background 0.25s;
+
+    svg { width: 16px; height: 16px; }
+  }
+
+  &:hover {
+    border-color: v.$color-accent;
+    background: rgba(232, 93, 4, 0.06);
+
+    .cta-arrow {
+      background: v.$color-accent;
+      color: #fff;
+    }
+  }
+}

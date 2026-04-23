@@ -1,0 +1,24 @@
+/// Mixin para centrar contenido con Flexbox
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/// Mixin para tamaños de fuente responsivos
+@mixin fluid-type($min-font, $max-font, $min-vw: 320px, $max-vw: 1200px) {
+  font-size: $min-font;
+
+  @media (min-width: $min-vw) {
+    font-size: calc(#{$min-font} + (#{$max-font} - #{$min-font}) * ((100vw - #{$min-vw}) / (#{$max-vw} - #{$min-vw})));
+  }
+
+  @media (min-width: $max-vw) {
+    font-size: $max-font;
+  }
+}
+
+/// Mixin para shadow profesional
+@mixin box-shadow($elevation: 4px) {
+  box-shadow: 0 $elevation $elevation rgba(0, 0, 0, 0.1);
+}

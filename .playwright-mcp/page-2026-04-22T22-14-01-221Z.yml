@@ -1,0 +1,296 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]:
+      - img "WT" [ref=e7]
+      - generic [ref=e8]: Disponible para proyectos
+    - generic [ref=e11]:
+      - img "Wile Tinoco" [ref=e12]
+      - generic: Wile
+    - generic [ref=e13]:
+      - paragraph [ref=e14]: wiltinoco@gmail.com
+      - paragraph [ref=e15]:
+        - generic [ref=e16]: 
+        - text: Lima, Perú
+    - generic [ref=e17]:
+      - link "GitHub" [ref=e18] [cursor=pointer]:
+        - /url: https://github.com/wiletinoco
+        - img [ref=e19]
+      - link "LinkedIn" [ref=e21] [cursor=pointer]:
+        - /url: https://linkedin.com/in/wiletinoco
+        - img [ref=e22]
+      - link "WhatsApp" [ref=e24] [cursor=pointer]:
+        - /url: https://wa.me/51999999999
+        - img [ref=e25]
+      - link "Email" [ref=e27] [cursor=pointer]:
+        - /url: mailto:wiltinoco@gmail.com
+        - img [ref=e28]
+    - link "Contáctame" [ref=e30] [cursor=pointer]:
+      - /url: "#contact"
+      - generic [ref=e31]: Contáctame
+      - img [ref=e33]
+  - main [ref=e35]:
+    - generic [ref=e37]:
+      - generic [ref=e38]: • Introducción
+      - heading "Infraestructura & Desarrollo Web de Alta Disponibilidad" [level=1] [ref=e39]:
+        - text: Infraestructura & Desarrollo
+        - text: Web de Alta Disponibilidad
+      - paragraph [ref=e40]:
+        - text: Especialista en backend, servidores y auditorías técnicas
+        - text: con más de 20 años transformando infraestructura en resultados.
+      - generic [ref=e41]:
+        - generic [ref=e42]: Linux & Windows Server
+        - generic [ref=e43]: DevOps & CI/CD
+        - generic [ref=e44]: Auditoría Web
+        - generic [ref=e45]: Azure & Cloud
+      - generic [ref=e46]:
+        - generic [ref=e47]:
+          - generic [ref=e48]: • Años de experiencia
+          - generic [ref=e49]: 20+
+        - generic [ref=e50]:
+          - generic [ref=e51]: • Proyectos completados
+          - generic [ref=e52]: 100+
+    - generic [ref=e54]:
+      - generic [ref=e55]: • Experiencia
+      - paragraph [ref=e56]:
+        - text: Más de dos décadas construyendo infraestructura robusta
+        - text: y escalable para empresas de todos los tamaños.
+      - generic [ref=e57]:
+        - generic [ref=e58]:
+          - generic [ref=e59]: Nativo Digital
+          - generic [ref=e60]:
+            - heading "Senior Developer" [level=3] [ref=e61]
+            - generic [ref=e62]: 2011 – 2013
+          - paragraph [ref=e63]: Modelado de negocios, desarrollo .NET, Angular y Node.js
+        - separator [ref=e64]
+        - generic [ref=e65]:
+          - generic [ref=e66]: Liquid SAC
+          - generic [ref=e67]:
+            - heading "Arquitecto Web & DevOps" [level=3] [ref=e68]
+            - generic [ref=e69]: 2012 – 2014
+          - paragraph [ref=e70]: Automatización de despliegues y optimización de servidores Azure/Linux
+        - separator [ref=e71]
+        - generic [ref=e72]:
+          - generic [ref=e73]: Freelance
+          - generic [ref=e74]:
+            - heading "Consultor de Infraestructura" [level=3] [ref=e75]
+            - generic [ref=e76]: 2014 – presente
+          - paragraph [ref=e77]: Auditorías técnicas, migraciones a cloud y soporte 24/7 para infraestructura web
+    - generic [ref=e79]:
+      - generic [ref=e81]:
+        - generic [ref=e82]: Proyectos Seleccionados
+        - generic [ref=e83]: •
+        - generic [ref=e84]: Selected Work
+        - generic [ref=e85]: •
+        - generic [ref=e86]: Proyectos Seleccionados
+        - generic [ref=e87]: •
+        - generic [ref=e88]: Selected Work
+        - generic [ref=e89]: •
+        - generic [ref=e90]: Proyectos Seleccionados
+        - generic [ref=e91]: •
+        - generic [ref=e92]: Selected Work
+        - generic [ref=e93]: •
+        - generic [ref=e94]: Proyectos Seleccionados
+        - generic [ref=e95]: •
+        - generic [ref=e96]: Selected Work
+        - generic [ref=e97]: •
+      - generic [ref=e98]:
+        - generic [ref=e99]:
+          - generic [ref=e102]: 
+          - generic [ref=e103]:
+            - generic [ref=e104]: Dashboard Analytics
+            - generic [ref=e105]:
+              - heading "SLA Manager" [level=3] [ref=e106]
+              - link "Ver proyecto" [ref=e107] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e108]
+            - generic [ref=e110]: Dic 2024
+        - generic [ref=e111]:
+          - generic [ref=e114]: 
+          - generic [ref=e115]:
+            - generic [ref=e116]: Desarrollo Web
+            - generic [ref=e117]:
+              - heading "Portal Corporativo" [level=3] [ref=e118]
+              - link "Ver proyecto" [ref=e119] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e120]
+            - generic [ref=e122]: Jul 2023
+        - generic [ref=e123]:
+          - generic [ref=e126]: 
+          - generic [ref=e127]:
+            - generic [ref=e128]: DevOps & Monitoring
+            - generic [ref=e129]:
+              - heading "Sistema de Monitoreo" [level=3] [ref=e130]
+              - link "Ver proyecto" [ref=e131] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e132]
+            - generic [ref=e134]: Mar 2023
+        - generic [ref=e135]:
+          - generic [ref=e138]: 
+          - generic [ref=e139]:
+            - generic [ref=e140]: Backend Development
+            - generic [ref=e141]:
+              - heading "API Gateway" [level=3] [ref=e142]
+              - link "Ver proyecto" [ref=e143] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e144]
+            - generic [ref=e146]: Ene 2022
+    - generic [ref=e148]:
+      - generic [ref=e149]: • Servicios
+      - generic [ref=e150]:
+        - generic [ref=e151] [cursor=pointer]:
+          - generic [ref=e152]:
+            - generic [ref=e153]: "01"
+            - heading "Infraestructura de Servidores" [level=2] [ref=e154]
+            - generic [ref=e156]: 
+          - list [ref=e157]:
+            - listitem [ref=e158]:
+              - generic [ref=e159]: 
+              - text: Linux & Windows Server
+            - listitem [ref=e160]:
+              - generic [ref=e161]: 
+              - text: Azure & Cloud VPS
+            - listitem [ref=e162]:
+              - generic [ref=e163]: 
+              - text: Servidores dedicados
+            - listitem [ref=e164]:
+              - generic [ref=e165]: 
+              - text: Alta disponibilidad
+        - separator [ref=e166]
+        - generic [ref=e168] [cursor=pointer]:
+          - generic [ref=e169]: "02"
+          - heading "Desarrollo Web Backend" [level=2] [ref=e170]
+          - generic [ref=e172]: 
+        - separator [ref=e173]
+        - generic [ref=e175] [cursor=pointer]:
+          - generic [ref=e176]: "03"
+          - heading "DevOps & CI/CD" [level=2] [ref=e177]
+          - generic [ref=e179]: 
+        - separator [ref=e180]
+        - generic [ref=e182] [cursor=pointer]:
+          - generic [ref=e183]: "04"
+          - heading "Auditoría & Seguridad" [level=2] [ref=e184]
+          - generic [ref=e186]: 
+        - separator [ref=e187]
+      - generic [ref=e188]:
+        - generic [ref=e189]:
+          - generic [ref=e190]: 
+          - text: Disponible
+          - strong [ref=e191]: en todo el mundo
+        - link "Contáctame" [ref=e192] [cursor=pointer]:
+          - /url: "#contact"
+          - text: Contáctame
+          - img [ref=e194]
+    - generic [ref=e197]:
+      - generic [ref=e198]: • Sobre mí
+      - heading "Detrás de cada solución hay una historia técnica" [level=2] [ref=e199]:
+        - text: Detrás de cada solución
+        - text: hay una
+        - emphasis [ref=e200]: historia técnica
+      - paragraph [ref=e201]: Con más de 20 años en el sector, me especializo en convertir infraestructura compleja en plataformas estables, seguras y de alto rendimiento. Trabajo de forma remota con clientes en toda Latinoamérica y más allá.
+      - generic [ref=e202]:
+        - generic [ref=e203]:
+          - heading "Backend" [level=4] [ref=e204]
+          - generic [ref=e205]:
+            - generic [ref=e206]: Node.js
+            - generic [ref=e207]: PHP
+            - generic [ref=e208]: .NET
+            - generic [ref=e209]: Python
+        - generic [ref=e210]:
+          - heading "Infraestructura" [level=4] [ref=e211]
+          - generic [ref=e212]:
+            - generic [ref=e213]: Linux
+            - generic [ref=e214]: Azure
+            - generic [ref=e215]: Docker
+            - generic [ref=e216]: Nginx
+        - generic [ref=e217]:
+          - heading "Herramientas" [level=4] [ref=e218]
+          - generic [ref=e219]:
+            - generic [ref=e220]: Git
+            - generic [ref=e221]: CI/CD
+            - generic [ref=e222]: MySQL
+            - generic [ref=e223]: MongoDB
+    - generic [ref=e225]:
+      - generic [ref=e226]: • Contacto
+      - heading "Hablemos de tu próximo proyecto" [level=2] [ref=e227]:
+        - text: Hablemos de tu
+        - text: próximo proyecto
+      - generic [ref=e229]:
+        - generic [ref=e230]:
+          - generic [ref=e231]:
+            - generic [ref=e232]: Nombre
+            - textbox "Tu nombre completo" [ref=e233]
+          - generic [ref=e234]:
+            - generic [ref=e235]: Email
+            - textbox "tu@correo.com" [ref=e236]
+        - generic [ref=e237]:
+          - generic [ref=e238]: Messenger / WhatsApp
+          - textbox "+51 999 999 999" [ref=e239]
+        - generic [ref=e240]:
+          - generic [ref=e241]: Mensaje
+          - textbox "Cuéntame sobre tu proyecto..." [ref=e242]
+        - generic [ref=e243]:
+          - generic [ref=e244]: Presupuesto estimado
+          - generic [ref=e245]:
+            - button "< S/.500" [ref=e246] [cursor=pointer]
+            - button "S/.500 – S/.2,000" [ref=e247] [cursor=pointer]
+            - button "S/.2,000 – S/.10,000" [ref=e248] [cursor=pointer]
+            - button "> S/.10,000" [ref=e249] [cursor=pointer]
+        - button "Enviar mensaje" [ref=e250] [cursor=pointer]:
+          - text: Enviar mensaje
+          - img [ref=e252]
+    - generic [ref=e255]:
+      - generic [ref=e256]:
+        - generic: Wile
+        - generic [ref=e258]:
+          - generic [ref=e259]: Hablemos
+          - generic [ref=e260]: •
+          - generic [ref=e261]: Contáctame
+          - generic [ref=e262]: •
+          - generic [ref=e263]: Hablemos
+          - generic [ref=e264]: •
+          - generic [ref=e265]: Contáctame
+          - generic [ref=e266]: •
+          - generic [ref=e267]: Hablemos
+          - generic [ref=e268]: •
+          - generic [ref=e269]: Contáctame
+          - generic [ref=e270]: •
+          - generic [ref=e271]: Hablemos
+          - generic [ref=e272]: •
+          - generic [ref=e273]: Contáctame
+          - generic [ref=e274]: •
+          - generic [ref=e275]: Hablemos
+          - generic [ref=e276]: •
+          - generic [ref=e277]: Contáctame
+          - generic [ref=e278]: •
+          - generic [ref=e279]: Hablemos
+          - generic [ref=e280]: •
+          - generic [ref=e281]: Contáctame
+          - generic [ref=e282]: •
+      - generic [ref=e283]:
+        - paragraph [ref=e284]: © 2026 Wile Tinoco. Todos los derechos reservados.
+        - generic [ref=e285]:
+          - link "GitHub" [ref=e286] [cursor=pointer]:
+            - /url: https://github.com/wiletinoco
+          - link "Email" [ref=e287] [cursor=pointer]:
+            - /url: mailto:wiltinoco@gmail.com
+          - link "WhatsApp" [ref=e288] [cursor=pointer]:
+            - /url: https://wa.me/51999999999
+  - navigation [ref=e289]:
+    - link "" [ref=e290] [cursor=pointer]:
+      - /url: "#hero"
+      - generic: 
+    - link "" [ref=e291] [cursor=pointer]:
+      - /url: "#experience"
+      - generic: 
+    - link "" [ref=e292] [cursor=pointer]:
+      - /url: "#projects"
+      - generic: 
+    - link "" [ref=e293] [cursor=pointer]:
+      - /url: "#services"
+      - generic: 
+    - link "" [ref=e294] [cursor=pointer]:
+      - /url: "#about"
+      - generic: 
+    - link "" [ref=e295] [cursor=pointer]:
+      - /url: "#contact"
+      - generic: 

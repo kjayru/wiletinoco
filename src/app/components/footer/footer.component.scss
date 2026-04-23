@@ -1,0 +1,69 @@
+@use '../../../assets/scss/_variables' as v;
+
+.section-footer {
+  padding: 2rem 4rem 3rem;
+
+  @media (max-width: 768px) { padding: 2rem 1.5rem 3rem; }
+}
+
+.footer-marquee {
+  position: relative;
+  padding: 1.5rem 0;
+  overflow: hidden;
+  border-radius: 20px;
+  margin-bottom: 2rem;
+}
+
+.signature-footer {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: v.$font-signature;
+  font-size: 2rem;
+  color: rgba(255,255,255,0.6);
+  z-index: 2;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.marquee-overflow { overflow: hidden; }
+
+.marquee-word {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  font-weight: 700;
+  color: v.$color-text;
+  white-space: nowrap;
+}
+
+.marquee-sep {
+  color: v.$color-accent;
+  font-size: 1.6rem;
+  flex-shrink: 0;
+}
+
+.footer-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer-copy {
+  font-size: 0.82rem;
+  color: v.$color-text-muted;
+}
+
+.footer-links {
+  display: flex;
+  gap: 1.5rem;
+
+  a {
+    font-size: 0.82rem;
+    color: v.$color-text-muted;
+    transition: color 0.2s;
+
+    &:hover { color: v.$color-accent; }
+  }
+}
