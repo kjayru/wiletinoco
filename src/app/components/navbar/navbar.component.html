@@ -1,20 +1,23 @@
 <aside class="sidebar-card">
 
-  <!-- Top: logo + disponibilidad -->
+  <!-- Top: logo + disponibilidad + lang toggle -->
   <div class="sidebar-top">
     <div class="brand-logo">
-      <img src="/images/logo-ico.png" alt="WT">
+      <img src="/images/logosite.svg" alt="WT">
     </div>
     <div class="available-badge">
       <span class="available-dot"></span>
-      Disponible para proyectos
+      {{ 'NAVBAR.AVAILABLE' | translate }}
     </div>
+    <button class="lang-toggle" (click)="toggleLang()" [title]="currentLang === 'es' ? 'Switch to English' : 'Cambiar a Español'">
+      {{ currentLang === 'es' ? 'EN' : 'ES' }}
+    </button>
   </div>
 
   <!-- Foto de perfil -->
   <div class="profile-wrap">
     <div class="profile-photo">
-      <img src="/images/fotoWile.jpeg" alt="Wile Tinoco" class="photo-img">
+      <img [src]="photoUrl" (error)="onPhotoError()" alt="Wile Tinoco" class="photo-img">
       <span class="signature-text">Wile</span>
     </div>
   </div>
@@ -46,7 +49,7 @@
 
   <!-- CTA -->
   <a href="#contact" class="btn-cta" (click)="scrollToSection('contact'); $event.preventDefault()">
-    <span>Contáctame</span>
+    <span>{{ 'NAVBAR.CTA' | translate }}</span>
     <div class="cta-arrow">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
     </div>
