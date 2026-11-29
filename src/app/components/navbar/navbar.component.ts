@@ -20,7 +20,7 @@ export class NavbarComponent implements OnInit, OnDestroy {
    * prerenderizado no quede sin imagen, y se sustituye al hidratar si el panel
    * tiene otra. Si la nueva no carga, `onPhotoError` vuelve a esta.
    */
-  readonly fallbackPhoto = '/images/fotoWile.jpeg';
+  readonly fallbackPhoto = '/images/fotoWile-animada.jpg';
   photoUrl = this.fallbackPhoto;
 
   private langSub!: Subscription;

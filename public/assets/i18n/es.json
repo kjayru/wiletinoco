@@ -1,0 +1,101 @@
+{
+  "NAVBAR": {
+    "AVAILABLE": "Disponible para proyectos",
+    "CTA": "Contáctame"
+  },
+  "HERO": {
+    "SECTION_LABEL": "Introducción",
+    "TITLE": "Senior Full Stack Developer<br>&amp; Arquitecto de Soluciones Web",
+    "DESC": "Especialista en .NET Core, Node.js y arquitecturas modernas, con más de 26 años construyendo sistemas escalables e integraciones contables. Experiencia en Inteligencia Artificial y desarrollo de AI Agents.",
+    "STAT_EXPERIENCE_LABEL": "Años de experiencia",
+    "STAT_PROJECTS_LABEL": "Proyectos completados"
+  },
+  "ABOUT": {
+    "SECTION_LABEL": "Sobre mí",
+    "TITLE_LINE1": "Detrás de cada solución",
+    "TITLE_LINE2": "hay una",
+    "TITLE_EM": "historia técnica",
+    "BIO": "Desarrollador Full Stack Senior con más de 26 años de experiencia en desarrollo web, aplicaciones de escritorio y administración de servidores. Especializado en .NET Core, Node.js y arquitecturas modernas, con sólida experiencia en integraciones contables, automatización de procesos y soluciones escalables. Actualmente explorando Inteligencia Artificial y desarrollo de AI Agents.",
+    "SKILL_BACKEND": "Backend & Full Stack",
+    "SKILL_FRONTEND": "Frontend",
+    "SKILL_INFRA": "Infraestructura & Cloud",
+    "SKILL_DB": "Bases de datos",
+    "SKILL_ORM": "ORM",
+    "SKILL_AI": "Inteligencia Artificial",
+    "AI_AGENTS": "AI Agents",
+    "AI_INTEGRATIONS": "Integraciones IA",
+    "AI_AUTOMATION": "Automatización"
+  },
+  "EXPERIENCE": {
+    "SECTION_LABEL": "Experiencia",
+    "INTRO": "Más de 26 años construyendo soluciones digitales robustas,<br>desde integraciones contables hasta arquitecturas cloud y AI Agents.",
+    "KHIPU_DESC": "Integraciones contables automatizadas con Node.js, Prisma, PostgreSQL y Next.js. Aplicación integradora .NET Core (WinForms), webhooks en tiempo real — reducción del 70% en tiempo operativo y +1,000 transacciones diarias.",
+    "HAVAS_DESC": "Desarrollo con .NET Core, Laravel, React, Angular y Next.js. Administración de infraestructura en Azure y DigitalOcean, CI/CD con Azure DevOps y Jenkins, optimización de bases de datos.",
+    "COBOS_DESC": "Desarrollo con Node, Laravel, React, Angular y Next.js. Administración de infraestructura en Azure y DigitalOcean, optimización de bases de datos.",
+    "NATIVO_DESC": "Modelado de negocios, desarrollo con .NET, Angular y Node.js.",
+    "LIQUID_DESC": "Administración de servidores Azure y DigitalOcean, Linux y Windows Server.",
+    "PETROPERU_DESC": "Desarrollo y mantenimiento de aplicaciones con Oracle, SQL Server y PostgreSQL.",
+    "REDCOL_DESC": "Desarrollo de aplicaciones y administración de servidores.",
+    "ROLE_SENIOR_FULLSTACK": "Senior Full Stack Developer",
+    "ROLE_FULLSTACK": "Full Stack Developer",
+    "ROLE_SENIOR_DEV": "Senior Developer",
+    "ROLE_ANALYST": "Analista Programador"
+  },
+  "SERVICES": {
+    "SECTION_LABEL": "Servicios",
+    "AVAILABLE_WORLDWIDE": "Disponible <strong>en todo el mundo</strong>",
+    "CTA": "Contáctame",
+    "S1_TITLE": "Desarrollo Full Stack",
+    "S1_ITEM1": ".NET Core & Node.js",
+    "S1_ITEM2": "Angular, React, Vue, Next.js",
+    "S1_ITEM3": "APIs REST & Webhooks en tiempo real",
+    "S1_ITEM4": "Arquitecturas DDD & microservicios",
+    "S2_TITLE": "Integraciones Contables & ERP",
+    "S2_ITEM1": "Automatización de procesos contables",
+    "S2_ITEM2": "Integración con sistemas ERP",
+    "S2_ITEM3": "Procesamiento de +1,000 transacciones diarias",
+    "S2_ITEM4": "Sincronización en tiempo real con Webhooks",
+    "S3_TITLE": "DevOps & Cloud",
+    "S3_ITEM1": "Azure & DigitalOcean",
+    "S3_ITEM2": "CI/CD con Azure DevOps y Jenkins",
+    "S3_ITEM3": "Docker & contenedores",
+    "S3_ITEM4": "Linux & Windows Server",
+    "S4_TITLE": "Inteligencia Artificial & AI Agents",
+    "S4_ITEM1": "Desarrollo de AI Agents personalizados",
+    "S4_ITEM2": "Automatización con IA",
+    "S4_ITEM3": "Integración de LLMs en aplicaciones",
+    "S4_ITEM4": "Optimización de flujos con machine learning"
+  },
+  "PROJECTS": {
+    "BANNER_TEXT": "Realicé proyectos para las siguientes empresas",
+    "COMPANIES_LABEL": "Empresas",
+    "BTN_PREV": "Anterior",
+    "BTN_NEXT": "Siguiente"
+  },
+  "CONTACT": {
+    "SECTION_LABEL": "Contacto",
+    "LABEL_NAME": "Nombre",
+    "PLACEHOLDER_NAME": "Tu nombre completo",
+    "LABEL_EMAIL": "Email",
+    "PLACEHOLDER_EMAIL": "tu@correo.com",
+    "LABEL_PHONE": "WhatsApp / Teléfono",
+    "PLACEHOLDER_PHONE": "+51 946 566 558",
+    "LABEL_MESSAGE": "Mensaje",
+    "PLACEHOLDER_MESSAGE": "Cuéntame sobre tu proyecto...",
+    "BTN_SUBMIT": "Enviar mensaje",
+    "BTN_SENDING": "Enviando...",
+    "ERROR": "Ocurrió un error. Intenta de nuevo.",
+    "RECAPTCHA_ERROR": "No pudimos verificar el envío. Desactiva el bloqueador de anuncios o inténtalo de nuevo."
+  },
+  "FOOTER": {
+    "RIGHTS": "Todos los derechos reservados."
+  },
+  "NAV": {
+    "HOME": "Inicio",
+    "EXPERIENCE": "Experiencia",
+    "PROJECTS": "Proyectos",
+    "SERVICES": "Servicios",
+    "ABOUT": "Sobre mí",
+    "CONTACT": "Contacto"
+  }
+}

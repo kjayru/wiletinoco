@@ -1,71 +1,71 @@
 <section class="section-experience" id="experience">
 
-  <div class="section-label">Experiencia</div>
+  <div class="section-label">{{ 'EXPERIENCE.SECTION_LABEL' | translate }}</div>
 
-  <p class="exp-intro">
-    Más de 26 años construyendo soluciones digitales robustas,<br>
-    desde integraciones contables hasta arquitecturas cloud y AI Agents.
-  </p>
+  <p class="exp-intro" [innerHTML]="'EXPERIENCE.INTRO' | translate"></p>
 
   <div class="exp-list">
 
     <div class="exp-item">
       <span class="exp-company">Khipu</span>
       <div class="exp-row">
-        <h3 class="exp-role">Senior Full Stack Developer</h3>
-        <span class="exp-date">Ago 2025 – May 2026</span>
+        <h3 class="exp-role">{{ 'EXPERIENCE.ROLE_SENIOR_FULLSTACK' | translate }}</h3>
       </div>
-      <p class="exp-desc">Integraciones contables automatizadas con Node.js, Prisma, PostgreSQL y Next.js. Aplicación integradora .NET Core (WinForms), webhooks en tiempo real — reducción del 70% en tiempo operativo y +1,000 transacciones diarias.</p>
+      <p class="exp-desc">{{ 'EXPERIENCE.KHIPU_DESC' | translate }}</p>
     </div>
     <hr class="section-divider">
 
     <div class="exp-item">
       <span class="exp-company">Havas Worldwide SAC</span>
       <div class="exp-row">
-        <h3 class="exp-role">Full Stack Developer</h3>
-        <span class="exp-date">Ago 2013 – Dic 2024</span>
+        <h3 class="exp-role">{{ 'EXPERIENCE.ROLE_FULLSTACK' | translate }}</h3>
       </div>
-      <p class="exp-desc">Desarrollo con .NET Core, Laravel, React, Angular y Next.js. Administración de infraestructura en Azure y DigitalOcean, CI/CD con Azure DevOps y Jenkins, optimización de bases de datos.</p>
+      <p class="exp-desc">{{ 'EXPERIENCE.HAVAS_DESC' | translate }}</p>
+    </div>
+    <hr class="section-divider">
+
+    <div class="exp-item">
+      <span class="exp-company">COBOS</span>
+      <div class="exp-row">
+        <h3 class="exp-role">{{ 'EXPERIENCE.ROLE_FULLSTACK' | translate }}</h3>
+      </div>
+      <p class="exp-desc">{{ 'EXPERIENCE.COBOS_DESC' | translate }}</p>
     </div>
     <hr class="section-divider">
 
     <div class="exp-item">
       <span class="exp-company">Nativo Digital</span>
       <div class="exp-row">
-        <h3 class="exp-role">Senior Developer</h3>
-        <span class="exp-date">2011 – 2013</span>
+        <h3 class="exp-role">{{ 'EXPERIENCE.ROLE_SENIOR_DEV' | translate }}</h3>
       </div>
-      <p class="exp-desc">Modelado de negocios, desarrollo con .NET, Angular y Node.js.</p>
+      <p class="exp-desc">{{ 'EXPERIENCE.NATIVO_DESC' | translate }}</p>
     </div>
     <hr class="section-divider">
 
     <div class="exp-item">
       <span class="exp-company">Liquid SAC</span>
       <div class="exp-row">
-        <h3 class="exp-role">Senior Developer</h3>
-        <span class="exp-date">2012 – 2013</span>
+        <h3 class="exp-role">{{ 'EXPERIENCE.ROLE_SENIOR_DEV' | translate }}</h3>
       </div>
-      <p class="exp-desc">Administración de servidores Azure y DigitalOcean, Linux y Windows Server.</p>
+      <p class="exp-desc">{{ 'EXPERIENCE.LIQUID_DESC' | translate }}</p>
     </div>
     <hr class="section-divider">
 
     <div class="exp-item">
       <span class="exp-company">Petroperú</span>
       <div class="exp-row">
-        <h3 class="exp-role">Analista Programador</h3>
-        <span class="exp-date">2011 – 2012</span>
+        <h3 class="exp-role">{{ 'EXPERIENCE.ROLE_ANALYST' | translate }}</h3>
       </div>
-      <p class="exp-desc">Desarrollo y mantenimiento de aplicaciones con Oracle, SQL Server y PostgreSQL.</p>
+      <p class="exp-desc">{{ 'EXPERIENCE.PETROPERU_DESC' | translate }}</p>
     </div>
     <hr class="section-divider">
 
     <div class="exp-item">
       <span class="exp-company">Redcol SAC</span>
       <div class="exp-row">
-        <h3 class="exp-role">Analista Programador</h3>
-        <span class="exp-date">2008 – 2011</span>
+        <h3 class="exp-role">{{ 'EXPERIENCE.ROLE_ANALYST' | translate }}</h3>
       </div>
-      <p class="exp-desc">Desarrollo de aplicaciones y administración de servidores.</p>
+      <p class="exp-desc">{{ 'EXPERIENCE.REDCOL_DESC' | translate }}</p>
     </div>
 
   </div>

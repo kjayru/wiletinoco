@@ -69,6 +69,24 @@
   50%       { opacity: 0.35; }
 }
 
+.lang-toggle {
+  background: transparent;
+  border: 1px solid v.$color-border;
+  border-radius: 20px;
+  color: v.$color-text-muted;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  padding: 0.28rem 0.65rem;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
+
+  &:hover {
+    color: v.$color-primary;
+    border-color: v.$color-primary;
+  }
+}
+
 // Foto — full width, overflow:hidden del card la recorta
 .profile-wrap {
   flex-shrink: 0;

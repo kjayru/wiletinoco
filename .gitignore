@@ -40,3 +40,11 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+# Environment / secrets
+src/environments/environment.prod.ts
+
+# Herramientas locales
+.claude/
+.playwright-mcp/
+/login.png

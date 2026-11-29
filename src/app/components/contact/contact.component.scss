@@ -95,7 +95,31 @@
   }
 }
 
+.form-feedback {
+  font-size: 0.9rem;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+
+  &.success {
+    background: rgba(29, 209, 161, 0.12);
+    color: #1dd1a1;
+    border: 1px solid rgba(29, 209, 161, 0.3);
+  }
+
+  &.error {
+    background: rgba(255, 107, 107, 0.12);
+    color: #ff6b6b;
+    border: 1px solid rgba(255, 107, 107, 0.3);
+  }
+}
+
 .submit-btn {
   align-self: flex-start;
   margin-top: 0.5rem;
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
 }

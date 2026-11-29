@@ -1,23 +1,10 @@
 <footer class="section-footer">
 
-  <!-- Marquee CTA -->
-  <div class="footer-marquee dark-card">
-    <span class="signature-footer">Wile</span>
-    <div class="marquee-overflow">
-      <div class="marquee-track">
-        @for (i of [1,2,3,4,5,6]; track i) {
-          <span class="marquee-word">Hablemos</span>
-          <span class="marquee-sep">•</span>
-          <span class="marquee-word">Contáctame</span>
-          <span class="marquee-sep">•</span>
-        }
-      </div>
-    </div>
-  </div>
+ 
 
   <!-- Bottom bar -->
   <div class="footer-bar">
-    <p class="footer-copy">© {{ currentYear }} Wile Tinoco. Todos los derechos reservados.</p>
+    <p class="footer-copy">© {{ currentYear }} Wile Tinoco. {{ 'FOOTER.RIGHTS' | translate }}</p>
     <div class="footer-links">
       <a href="https://github.com/kjayru" target="_blank">GitHub</a>
       <a href="mailto:wiltinoco@gmail.com">Email</a>

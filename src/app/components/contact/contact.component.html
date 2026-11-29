@@ -1,51 +1,52 @@
 <section class="section-contact" id="contact">
 
-  <div class="section-label">Contacto</div>
-
-  <h2 class="contact-title">Hablemos de tu<br>próximo proyecto</h2>
+  <div class="section-label">{{ 'CONTACT.SECTION_LABEL' | translate }}</div>
 
   <div class="dark-card contact-card">
 
-    <form class="contact-form">
+    <form class="contact-form" [formGroup]="form" (ngSubmit)="onSubmit()" (focusin)="onFormFocus()">
       <div class="form-row">
         <div class="field-wrap">
-          <label>Nombre</label>
-          <input type="text" placeholder="Tu nombre completo">
+          <label>{{ 'CONTACT.LABEL_NAME' | translate }}</label>
+          <input type="text" formControlName="name" [placeholder]="'CONTACT.PLACEHOLDER_NAME' | translate"
+            [class.is-invalid]="form.get('name')?.invalid && form.get('name')?.touched">
         </div>
         <div class="field-wrap">
-          <label>Email</label>
-          <input type="email" placeholder="tu&#64;correo.com">
+          <label>{{ 'CONTACT.LABEL_EMAIL' | translate }}</label>
+          <input type="email" formControlName="email" [placeholder]="'CONTACT.PLACEHOLDER_EMAIL' | translate"
+            [class.is-invalid]="form.get('email')?.invalid && form.get('email')?.touched">
         </div>
       </div>
 
       <div class="field-wrap">
-        <label>WhatsApp / Teléfono</label>
-        <input type="text" placeholder="+51 946 566 558">
+        <label>{{ 'CONTACT.LABEL_PHONE' | translate }}</label>
+        <input type="text" formControlName="phone" [placeholder]="'CONTACT.PLACEHOLDER_PHONE' | translate">
       </div>
 
       <div class="field-wrap">
-        <label>Mensaje</label>
-        <textarea rows="4" placeholder="Cuéntame sobre tu proyecto..."></textarea>
+        <label>{{ 'CONTACT.LABEL_MESSAGE' | translate }}</label>
+        <textarea rows="4" formControlName="message" [placeholder]="'CONTACT.PLACEHOLDER_MESSAGE' | translate"
+          [class.is-invalid]="form.get('message')?.invalid && form.get('message')?.touched"></textarea>
       </div>
 
-      <div class="budget-wrap">
-        <label>Presupuesto estimado</label>
-        <div class="budget-chips">
-          <button type="button" class="chip" [class.active]="budget === 'A'" (click)="budget = 'A'">&lt; S/.500</button>
-          <button type="button" class="chip" [class.active]="budget === 'B'" (click)="budget = 'B'">S/.500 – S/.2,000</button>
-          <button type="button" class="chip" [class.active]="budget === 'C'" (click)="budget = 'C'">S/.2,000 – S/.10,000</button>
-          <button type="button" class="chip" [class.active]="budget === 'D'" (click)="budget = 'D'">&gt; S/.10,000</button>
-        </div>
-      </div>
+      @if (successMessage) {
+        <p class="form-feedback success">{{ successMessage }}</p>
+      }
+      @if (errorMessage) {
+        <p class="form-feedback error">{{ errorMessage }}</p>
+      }
 
-      <button type="submit" class="btn-pill submit-btn">
-        Enviar mensaje
-        <span class="pill-arrow">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
-        </span>
+      <button type="submit" class="btn-pill submit-btn" [disabled]="loading">
+        {{ loading ? ('CONTACT.BTN_SENDING' | translate) : ('CONTACT.BTN_SUBMIT' | translate) }}
+        @if (!loading) {
+          <span class="pill-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </span>
+        }
       </button>
     </form>
 
   </div>
 
 </section>
+

@@ -4,40 +4,51 @@
   <div class="works-banner">
     <div class="marquee-track">
       @for (i of [1,2,3,4]; track i) {
-        <span class="banner-text">Proyectos Seleccionados</span>
+        <span class="banner-text">{{ 'PROJECTS.BANNER_TEXT' | translate }}</span>
         <span class="banner-dot">•</span>
-        <span class="banner-text">Selected Work</span>
-        <span class="banner-dot">•</span>
+       
       }
     </div>
   </div>
 
-  <!-- Project cards -->
-  <div class="projects-grid">
+  <!-- Logos slider -->
+  <div class="logos-section">
 
-    @for (project of projects; track project.id) {
-      <div class="project-card dark-card">
-        <div class="project-img-wrap">
-          @if (project.image) {
-            <img [src]="project.image" [alt]="project.title" class="project-img">
-          } @else {
-            <div class="project-img-placeholder">
-              <i [class]="'bi bi-' + project.icon"></i>
-            </div>
-          }
-        </div>
-        <div class="project-info">
-          <span class="project-cat">{{ project.category }}</span>
-          <div class="project-row">
-            <h3 class="project-title">{{ project.title }}</h3>
-            <a href="#" class="project-arrow" title="Ver proyecto">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
-            </a>
-          </div>
-          <span class="project-date">{{ project.date }}</span>
-        </div>
+    <div class="logos-header">
+      <span class="logos-label">{{ 'PROJECTS.COMPANIES_LABEL' | translate }}</span>
+      <div class="logos-nav">
+        <button class="nav-btn" (click)="prev()" [disabled]="isAtStart" [attr.aria-label]="'PROJECTS.BTN_PREV' | translate">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"/>
+          </svg>
+        </button>
+        <button class="nav-btn" (click)="next()" [disabled]="isAtEnd" [attr.aria-label]="'PROJECTS.BTN_NEXT' | translate">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"/>
+          </svg>
+        </button>
       </div>
-    }
+    </div>
+
+    <div class="logos-viewport">
+      <div class="logos-track" #track [style.transform]="'translateX(-' + offsetPx + 'px)'">
+        @for (logo of logos; track logo.id) {
+          <div class="logo-card">
+            <div class="logo-img-wrap">
+              <img [src]="logo.src" [alt]="logo.name" class="logo-img" loading="lazy">
+            </div>
+            <span class="logo-name">{{ logo.name }}</span>
+          </div>
+        }
+      </div>
+    </div>
+
+    <!-- Dots indicator -->
+    <div class="slider-dots">
+      @for (logo of logos; track logo.id; let i = $index) {
+        <span class="dot" [class.active]="i === currentIndex"></span>
+      }
+    </div>
 
   </div>
 

@@ -1,27 +1,70 @@
-import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { Component, PLATFORM_ID, inject, ViewChild, ElementRef } from '@angular/core';
+import { CommonModule, isPlatformBrowser } from '@angular/common';
+import { TranslateModule } from '@ngx-translate/core';
 
-interface Project {
+interface ClientLogo {
   id: number;
-  category: string;
-  title: string;
-  date: string;
-  icon: string;
-  image?: string;
+  name: string;
+  src: string;
 }
 
 @Component({
   selector: 'app-projects',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule, TranslateModule],
   templateUrl: './projects.component.html',
   styleUrls: ['./projects.component.scss']
 })
 export class ProjectsComponent {
-  projects: Project[] = [
-    { id: 1, category: 'Integración Contable — Khipu',       title: 'Motor de Integración Contable',   date: '2025 – 2026', icon: 'receipt-cutoff', image: '/images/intregador-contable.png' },
-    { id: 2, category: 'Eleden - ecommerce',        title: 'Portal de ventas de alimentos',  date: '2021 – 2026', icon: 'globe2', image: '/images/ecommerce-eden.png' },
-    { id: 3, category: 'Simsa - CMS',                     title: 'SIMSA',  date: '2022',        icon: 'gear-wide-connected' , image: '/images/simsa.png'},
-    { id: 4, category: 'Administrador - CMS',            title: 'Administrador CMS',      date: '2024 – 2025', icon: 'cpu-fill', image: '/images/administrador.png'},
+  private platformId = inject(PLATFORM_ID);
+
+  @ViewChild('track') trackRef!: ElementRef<HTMLElement>;
+
+  logos: ClientLogo[] = [
+    { id: 1, name: 'Claro',    src: 'images/logos/logo-claro.svg' },
+    { id: 2, name: 'Khipu',    src: 'images/logos/logo-khipu.svg' },
+    { id: 3, name: 'Medilab',  src: 'images/logos/logo-medilab.svg' },
+    { id: 4, name: 'SIMSA',    src: 'images/logos/logo-simsa.svg' },
+    { id: 5, name: 'Eden',     src: 'images/logos/logoeden.png' },
+    { id: 6, name: 'OXXO',     src: 'images/logos/oxxo-logo.svg' },
+    { id: 7, name: 'Valley',   src: 'images/logos/valley-logo.svg' },
   ];
+
+  currentIndex = 0;
+  offsetPx = 0;
+
+  private get visibleCount(): number {
+    if (!isPlatformBrowser(this.platformId)) return 3;
+    if (window.innerWidth < 600) return 1;
+    if (window.innerWidth < 1024) return 2;
+    return 3;
+  }
+
+  get isAtStart(): boolean {
+    return this.currentIndex <= 0;
+  }
+
+  get isAtEnd(): boolean {
+    return this.currentIndex >= this.logos.length - this.visibleCount;
+  }
+
+  prev(): void {
+    if (!isPlatformBrowser(this.platformId) || this.isAtStart) return;
+    this.currentIndex--;
+    this.updateOffset();
+  }
+
+  next(): void {
+    if (!isPlatformBrowser(this.platformId) || this.isAtEnd) return;
+    this.currentIndex++;
+    this.updateOffset();
+  }
+
+  private updateOffset(): void {
+    if (!this.trackRef) return;
+    const card = this.trackRef.nativeElement.querySelector<HTMLElement>('.logo-card');
+    if (!card) return;
+    const gap = parseFloat(getComputedStyle(this.trackRef.nativeElement).gap) || 16;
+    this.offsetPx = this.currentIndex * (card.offsetWidth + gap);
+  }
 }

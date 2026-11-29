@@ -1,6 +1,6 @@
 <section class="section-services" id="services">
 
-  <div class="section-label">Servicios</div>
+  <div class="section-label">{{ 'SERVICES.SECTION_LABEL' | translate }}</div>
 
   <div class="services-accordion">
     @for (svc of services; track svc.num; let i = $index) {
@@ -30,10 +30,10 @@
   <div class="services-footer">
     <span class="services-reach">
       <i class="bi bi-globe"></i>
-      Disponible <strong>en todo el mundo</strong>
+      <span [innerHTML]="'SERVICES.AVAILABLE_WORLDWIDE' | translate"></span>
     </span>
-    <a href="#contact" class="btn-pill" (click)="$event.preventDefault()">
-      Contáctame
+    <a href="#contact" class="btn-pill" (click)="scrollToContact($event)">
+      {{ 'SERVICES.CTA' | translate }}
       <span class="pill-arrow">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
       </span>

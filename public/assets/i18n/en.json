@@ -1,0 +1,101 @@
+{
+  "NAVBAR": {
+    "AVAILABLE": "Available for projects",
+    "CTA": "Contact me"
+  },
+  "HERO": {
+    "SECTION_LABEL": "Introduction",
+    "TITLE": "Senior Full Stack Developer<br>&amp; Web Solutions Architect",
+    "DESC": "Specialist in .NET Core, Node.js and modern architectures, with over 26 years building scalable systems and accounting integrations. Experience in Artificial Intelligence and AI Agents development.",
+    "STAT_EXPERIENCE_LABEL": "Years of experience",
+    "STAT_PROJECTS_LABEL": "Completed projects"
+  },
+  "ABOUT": {
+    "SECTION_LABEL": "About me",
+    "TITLE_LINE1": "Behind every solution",
+    "TITLE_LINE2": "there is a",
+    "TITLE_EM": "technical story",
+    "BIO": "Senior Full Stack Developer with over 26 years of experience in web development, desktop applications and server administration. Specialized in .NET Core, Node.js and modern architectures, with solid experience in accounting integrations, process automation and scalable solutions. Currently exploring Artificial Intelligence and AI Agents development.",
+    "SKILL_BACKEND": "Backend & Full Stack",
+    "SKILL_FRONTEND": "Frontend",
+    "SKILL_INFRA": "Infrastructure & Cloud",
+    "SKILL_DB": "Databases",
+    "SKILL_ORM": "ORM",
+    "SKILL_AI": "Artificial Intelligence",
+    "AI_AGENTS": "AI Agents",
+    "AI_INTEGRATIONS": "AI Integrations",
+    "AI_AUTOMATION": "Automation"
+  },
+  "EXPERIENCE": {
+    "SECTION_LABEL": "Experience",
+    "INTRO": "Over 26 years building robust digital solutions,<br>from accounting integrations to cloud architectures and AI Agents.",
+    "KHIPU_DESC": "Automated accounting integrations with Node.js, Prisma, PostgreSQL and Next.js. .NET Core integrator application (WinForms), real-time webhooks — 70% reduction in operational time and +1,000 daily transactions.",
+    "HAVAS_DESC": "Development with .NET Core, Laravel, React, Angular and Next.js. Infrastructure management on Azure and DigitalOcean, CI/CD with Azure DevOps and Jenkins, database optimization.",
+    "COBOS_DESC": "Development with Node, Laravel, React, Angular and Next.js. Infrastructure management on Azure and DigitalOcean, database optimization.",
+    "NATIVO_DESC": "Business modeling, development with .NET, Angular and Node.js.",
+    "LIQUID_DESC": "Server administration on Azure and DigitalOcean, Linux and Windows Server.",
+    "PETROPERU_DESC": "Application development and maintenance with Oracle, SQL Server and PostgreSQL.",
+    "REDCOL_DESC": "Application development and server administration.",
+    "ROLE_SENIOR_FULLSTACK": "Senior Full Stack Developer",
+    "ROLE_FULLSTACK": "Full Stack Developer",
+    "ROLE_SENIOR_DEV": "Senior Developer",
+    "ROLE_ANALYST": "Programmer Analyst"
+  },
+  "SERVICES": {
+    "SECTION_LABEL": "Services",
+    "AVAILABLE_WORLDWIDE": "Available <strong>worldwide</strong>",
+    "CTA": "Contact me",
+    "S1_TITLE": "Full Stack Development",
+    "S1_ITEM1": ".NET Core & Node.js",
+    "S1_ITEM2": "Angular, React, Vue, Next.js",
+    "S1_ITEM3": "REST APIs & Real-time Webhooks",
+    "S1_ITEM4": "DDD & microservices architectures",
+    "S2_TITLE": "Accounting & ERP Integrations",
+    "S2_ITEM1": "Accounting process automation",
+    "S2_ITEM2": "ERP system integration",
+    "S2_ITEM3": "Processing +1,000 daily transactions",
+    "S2_ITEM4": "Real-time synchronization with Webhooks",
+    "S3_TITLE": "DevOps & Cloud",
+    "S3_ITEM1": "Azure & DigitalOcean",
+    "S3_ITEM2": "CI/CD with Azure DevOps and Jenkins",
+    "S3_ITEM3": "Docker & containers",
+    "S3_ITEM4": "Linux & Windows Server",
+    "S4_TITLE": "Artificial Intelligence & AI Agents",
+    "S4_ITEM1": "Custom AI Agents development",
+    "S4_ITEM2": "AI-powered automation",
+    "S4_ITEM3": "LLM integration into applications",
+    "S4_ITEM4": "Workflow optimization with machine learning"
+  },
+  "PROJECTS": {
+    "BANNER_TEXT": "I've built projects for the following companies",
+    "COMPANIES_LABEL": "Companies",
+    "BTN_PREV": "Previous",
+    "BTN_NEXT": "Next"
+  },
+  "CONTACT": {
+    "SECTION_LABEL": "Contact",
+    "LABEL_NAME": "Name",
+    "PLACEHOLDER_NAME": "Your full name",
+    "LABEL_EMAIL": "Email",
+    "PLACEHOLDER_EMAIL": "you@email.com",
+    "LABEL_PHONE": "WhatsApp / Phone",
+    "PLACEHOLDER_PHONE": "+51 946 566 558",
+    "LABEL_MESSAGE": "Message",
+    "PLACEHOLDER_MESSAGE": "Tell me about your project...",
+    "BTN_SUBMIT": "Send message",
+    "BTN_SENDING": "Sending...",
+    "ERROR": "An error occurred. Please try again.",
+    "RECAPTCHA_ERROR": "We couldn't verify your submission. Disable your ad blocker or try again."
+  },
+  "FOOTER": {
+    "RIGHTS": "All rights reserved."
+  },
+  "NAV": {
+    "HOME": "Home",
+    "EXPERIENCE": "Experience",
+    "PROJECTS": "Projects",
+    "SERVICES": "Services",
+    "ABOUT": "About me",
+    "CONTACT": "Contact"
+  }
+}

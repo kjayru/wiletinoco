@@ -4,7 +4,7 @@
       [href]="'#' + item.id"
       class="nav-icon-btn"
       [class.active]="activeSection === item.id"
-      [title]="item.label"
+      [title]="item.labelKey | translate"
       (click)="scrollTo(item.id, $event)">
       <i [class]="'bi bi-' + item.icon"></i>
     </a>

@@ -1,16 +1,10 @@
 <section class="section-hero" id="hero">
 
-  <div class="section-label">Introducción</div>
+  <div class="section-label">{{ 'HERO.SECTION_LABEL' | translate }}</div>
 
-  <h1 class="hero-title">
-    Senior Full Stack Developer<br>&amp; Arquitecto de Soluciones Web
-  </h1>
+  <h1 class="hero-title" [innerHTML]="'HERO.TITLE' | translate"></h1>
 
-  <p class="hero-desc">
-    Especialista en .NET Core, Node.js y arquitecturas modernas,
-    con más de 26 años construyendo sistemas escalables e integraciones contables.
-    Experiencia en Inteligencia Artificial y desarrollo de AI Agents.
-  </p>
+  <p class="hero-desc">{{ 'HERO.DESC' | translate }}</p>
 
   <div class="hero-tags">
     <span class="tag-pill">.NET Core</span>
@@ -22,11 +16,11 @@
 
   <div class="hero-stats">
     <div class="dark-card stat-card">
-      <span class="stat-label">Años de experiencia</span>
+      <span class="stat-label">{{ 'HERO.STAT_EXPERIENCE_LABEL' | translate }}</span>
       <span class="stat-value">26+</span>
     </div>
     <div class="dark-card stat-card">
-      <span class="stat-label">Proyectos completados</span>
+      <span class="stat-label">{{ 'HERO.STAT_PROJECTS_LABEL' | translate }}</span>
       <span class="stat-value">100+</span>
     </div>
   </div>
